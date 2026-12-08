@@ -1,407 +1,180 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الموقع الشخصي لعبدالله أحمد - طالب المساحة البحرية والجيوماتكس">
+  <title>عبدالله أحمد | Marine Surveying & Geomatics</title>
 
-    <title>عبدالله أحمد | Personal Website</title>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <!-- CSS -->
-    <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
 
-    <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container nav-container">
+      <a class="logo" href="#home" aria-label="العودة للرئيسية">
+        <span class="logo-mark">A</span>
+        <span>Abdullah<span class="logo-dot">.</span></span>
+      </a>
 
-    <header class="header">
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="فتح القائمة" aria-expanded="false">
+        <i class="fa-solid fa-bars"></i>
+      </button>
 
-                    <div class="container nav-container">
-                            <div class="logo">
-                <img src="profile.jpg.jpg" alt="Abdullah Ahmed">
-                <span>Abdullah</span>
-            </div>
-                        <nav class="navbar">
+      <nav class="navbar" id="navbar">
+        <a href="#home" class="nav-link active">الرئيسية</a>
+        <a href="#about" class="nav-link">عنّي</a>
+        <a href="#skills" class="nav-link">مهاراتي</a>
+        <a href="#contact" class="nav-link">تواصل معي</a>
+      </nav>
+      <a class="header-cta" href="#contact">لنتواصل <i class="fa-solid fa-arrow-left"></i></a>
+    </div>
+  </header>
 
-                <a href="#home">الرئيسية</a>
-                <a href="#about">عنّي</a>
-                <a href="#skills">مهاراتي</a>
-                <a href="#contact">تواصل معي</a>
-
-            </nav>
-
-            <button class="menu-btn" id="menuBtn">
-                ☰
-            </button>
-
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div class="hero-text reveal">
+          <span class="eyebrow"><span class="eyebrow-line"></span> أهلاً بك في موقعي الشخصي</span>
+          <h1>أنا <span>عبدالله أحمد</span></h1>
+          <h2>Marine Surveying <span>&</span> Geomatics</h2>
+          <p class="hero-arabic-title">المساحة البحرية والجيوماتكس</p>
+          <p class="hero-description">
+            طالب بكلية الآداب، أدرس برنامج المساحة البحرية والجيوماتكس.
+            أعمل على تطوير مهاراتي في المساحة والخرائط ونظم المعلومات الجغرافية،
+            وأهتم أيضًا بعالم التسويق وبناء الأفكار والمشروعات.
+          </p>
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">اكتشف المزيد <i class="fa-solid fa-arrow-left"></i></a>
+            <a href="#contact" class="btn btn-outline">تواصل معي</a>
+          </div>
+          <div class="hero-social">
+            <span>تابعني</span>
+            <a href="https://www.facebook.com/bdallhahmdalsyd.816883" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.tiktok.com/@user2091318618071" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://wa.me/201122827623" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
         </div>
 
-    </header>
+        <div class="hero-visual reveal">
+          <div class="visual-orbit orbit-one"></div>
+          <div class="visual-orbit orbit-two"></div>
+          <div class="profile-frame">
+            <div class="profile-topline"><span></span><span></span><span></span></div>
+            <img src="profile.jpg.jpg" alt="abdullah_portfolio_redesign/profile.jpg.jpg" class="profile-image">
+            <div class="profile-caption">
+              <span class="caption-icon"><i class="fa-solid fa-compass"></i></span>
+              <span><strong>Explore. Learn. Create.</strong><small>Geomatics Student</small></span>
+            </div>
+          </div>
+          <div class="floating-tag tag-top"><i class="fa-solid fa-location-dot"></i> GIS & Mapping</div>
+          <div class="floating-tag tag-bottom"><i class="fa-solid fa-water"></i> Marine Surveying</div>
+        </div>
+      </div>
+      <a class="scroll-indicator" href="#about"><span></span> اكتشف الموقع</a>
+    </section>
 
-<!-- ===============================
-     Hero Section
-================================ -->
-
-<section class="hero" id="home">
-
-    <div class="hero-bg"></div>
-
-    <div class="container hero-content">
-
-        <!-- النص -->
-        <div class="hero-text">
-
-            <span class="hero-small-title">
-                مرحبًا، أنا
-            </span>
-
-            <h1>
-                عبدالله أحمد
-            </h1>
-
-            <h2>
-               Marine Surveying &  Geomatics 
-            </h2>
-
-            <p class="hero-arabic-title">
-                 المساحة البحريةوالجيوماتكس
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">GET TO KNOW ME</span>
+          <h2>نبذة <span>عنّي</span></h2>
+          <p>خطواتي الأولى نحو مستقبل مهني في مجال الجيوماتكس والمساحة.</p>
+        </div>
+        <div class="about-grid">
+          <div class="about-copy panel reveal">
+            <span class="mini-label"><i class="fa-solid fa-user-astronaut"></i> من أنا؟</span>
+            <h3>التعلّم المستمر هو <span>طريق التطور</span></h3>
+            <p>
+              أنا عبدالله أحمد، طالب بكلية الآداب في برنامج المساحة البحرية والجيوماتكس.
+              أسعى إلى بناء أساس علمي وعملي قوي في أعمال المساحة، وإنتاج الخرائط،
+              وتحليل البيانات المكانية باستخدام الأدوات والتقنيات الحديثة.
             </p>
-
-            <p class="hero-description">
-                طالب يدرس فى برنامج المساحة البحرية و الجيوماتكس 
-                وأسعى إلى تطوير مهاراتي وبناء مستقبلي في هذا المجال.
+            <p>
+              إلى جانب دراستي، لدي اهتمام بالتسويق <b>Marketing</b> وتعلّم كيفية
+              تقديم الأفكار والمشروعات بصورة واضحة وجذابة.
             </p>
+          </div>
+          <div class="about-details reveal">
+            <div class="detail-card"><span class="detail-icon"><i class="fa-solid fa-graduation-cap"></i></span><div><small>الدراسة</small><strong>كلية الآداب</strong></div></div>
+            <div class="detail-card"><span class="detail-icon"><i class="fa-solid fa-compass-drafting"></i></span><div><small>البرنامج</small><strong>Marine Surveying & Geomatics</strong></div></div>
+            <div class="detail-card"><span class="detail-icon"><i class="fa-solid fa-bullhorn"></i></span><div><small>اهتمام إضافي</small><strong>Marketing</strong></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <div class="hero-buttons">
-
-                <a href="#about" class="btn primary-btn">
-                    تعرف عليّ
-                </a>
-
-                <a href="#contact" class="btn secondary-btn">
-                    تواصل معي
-                </a>
-
-            </div>
-
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">WHAT I'M LEARNING</span>
+          <h2>مجالات <span>اهتمامي</span></h2>
+          <p>مجالات أدرسها وأعمل على تطوير معرفتي ومهاراتي فيها.</p>
         </div>
 
+        <div class="skills-layout">
+          <div class="skill-bars panel reveal">
+            <div class="panel-heading"><div><span class="mini-label">MY LEARNING JOURNEY</span><h3>رحلة التعلّم</h3></div><i class="fa-solid fa-chart-simple"></i></div>
+            <div class="skill-progress">
+              <div class="skill-info"><span>Marine Surveying</span><span class="percentage">قيد التعلّم</span></div>
+              <div class="progress-bar"><span class="progress" data-width="0"></span></div>
+            </div>
+            <div class="skill-progress">
+              <div class="skill-info"><span>Geomatics</span><span class="percentage">25%</span></div>
+              <div class="progress-bar"><span class="progress" data-width="25"></span></div>
+            </div>
+            <div class="skill-progress">
+              <div class="skill-info"><span>GIS</span><span class="percentage">25%</span></div>
+              <div class="progress-bar"><span class="progress" data-width="25"></span></div>
+            </div>
+            <div class="skill-progress">
+              <div class="skill-info"><span>Surveying</span><span class="percentage">قيد التعلّم</span></div>
+              <div class="progress-bar"><span class="progress" data-width="0"></span></div>
+            </div>
+            <p class="progress-note"><i class="fa-regular fa-circle-info"></i> النسب تقديرية للتعبير عن مرحلة التعلّم الحالية، ويمكنك تعديلها من ملف HTML.</p>
+          </div>
 
-        <!-- الصورة -->
-       <div class="hero-image">
+          <div class="skills-grid">
+            <article class="skill-card reveal"><span class="skill-icon"><i class="fa-solid fa-water"></i></span><h3>Marine Surveying</h3><p>التعرّف على أعمال المساحة البحرية وطرق جمع البيانات المكانية والبحرية.</p><span class="card-number">01</span></article>
+            <article class="skill-card reveal"><span class="skill-icon"><i class="fa-solid fa-earth-africa"></i></span><h3>Geomatics</h3><p>الخرائط والبيانات المكانية وتقنيات جمع المعلومات الجغرافية وإدارتها.</p><span class="card-number">02</span></article>
+            <article class="skill-card reveal"><span class="skill-icon"><i class="fa-solid fa-ruler-combined"></i></span><h3>Surveying</h3><p>مبادئ الرفع المساحي وقياس المواقع والتعامل مع الإحداثيات.</p><span class="card-number">03</span></article>
+            <article class="skill-card reveal"><span class="skill-icon"><i class="fa-solid fa-map-location-dot"></i></span><h3>GIS</h3><p>نظم المعلومات الجغرافية وتنظيم البيانات المكانية وتحليلها وعرضها.</p><span class="card-number">04</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-    <div class="image-circle">
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-decoration"><i class="fa-solid fa-paper-plane"></i></div>
+          <span class="section-kicker">LET'S CONNECT</span>
+          <h2>يسعدني <span>التواصل معك</span></h2>
+          <p>للتواصل أو تبادل الأفكار والخبرات، يمكنك الوصول إليّ من خلال حساباتي التالية.</p>
+          <div class="contact-links">
+            <a href="https://www.facebook.com/bdallhahmdalsyd.816883" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-facebook-f"></i><span>Facebook</span></a>
+            <a href="https://www.tiktok.com/@user2091318618071" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-tiktok"></i><span>TikTok</span></a>
+            <a href="https://wa.me/201122827623" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
 
-        <img src="profile.jpg.jpg" alt="عبدالله أحمد">
-
+  <footer class="footer">
+    <div class="container footer-content">
+      <a class="logo footer-logo" href="#home"><span class="logo-mark">A</span><span>Abdullah<span class="logo-dot">.</span></span></a>
+      <p>© 2026 Abdullah Ahmed. جميع الحقوق محفوظة.</p>
+      <a href="#home" class="back-top" aria-label="العودة للأعلى"><i class="fa-solid fa-arrow-up"></i></a>
     </div>
+  </footer>
 
-</div>   </div>
-
-    </div>
-
-</section>
-    
-
-
-        <!-- ================= ABOUT ================= -->
-
-        <section class="about section" id="about">
-
-            <div class="container">
-
-                <div class="section-title">
-
-                    <span>ABOUT ME</span>
-
-                    <h2>
-                        عنّي
-                    </h2>
-
-                </div>
-
-                <div class="about-content">
-
-                    <div class="about-text">
-
-                        <h3>
-                            نبذة بسيطة عني
-                        </h3>
-
-                        <p>
-                            أنا عبدالله أحمد، طالب  " بكليةالاداب" برنامج
-                     المساحة البحريه والجيوماتكس
-                        </p>
-
-                        <p>
-                            أعمل حاليًا على تطوير معرفتي ومهاراتي
-                            في مجالات المساحة البحريه والخرائط والجيوماتكس،
-                            وأسعى إلى اكتساب الخبرة العملية
-                        وبناء مستقبل مهني في هذا المجال.
-                      الى جانب ذالك لدى شغف بالتسويق الMarketing 📈
-                    </p>
-
-                    </div>
-
-                    <div class="about-card">
-
-                        <div class="info-item">
-                            <span>المجال</span>
-                            <strong>  Surveying  </strong>
-                        </div>
-
-                        <div class="info-item">
-                            <span>التخصص</span>
-                            <strong>Geomatics</strong>
-                        </div>
-
-                        <div class="info-item">
-                            <span>الاهتمام</span>
-                            <strong> Marketing  </strong>
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-        <!-- ================= SKILLS ================= -->
-
-<section class="skills section" id="skills">
-
-    <div class="container">
-
-        <div class="section-title">
-
-            <span>MY SKILLS</span>
-
-            <h2>
-                مهاراتي
-            </h2>
-
-        </div>
-
-
-        <!-- SKILLS STATISTICS -->
-
-        <div class="skill-statistics">
-
-            <div class="skill-progress">
-
-                <div class="skill-info">
-                    <span>Marine Surveying</span>
-                    <span class="percentage">0%</span>
-                </div>
-
-                <div class="progress-bar">
-                    <span class="progress" data-width="0%"></span>
-                </div>
-
-            </div>
-
-
-            <div class="skill-progress">
-
-                <div class="skill-info">
-                    <span>Geomatics</span>
-                    <span class="percentage">25%</span>
-                </div>
-
-                <div class="progress-bar">
-                    <span class="progress" data-width="25%"></span>
-                </div>
-
-            </div>
-
-
-            <div class="skill-progress">
-
-                <div class="skill-info">
-                    <span>GIS</span>
-                    <span class="percentage">25%</span>
-                </div>
-
-                <div class="progress-bar">
-                    <span class="progress" data-width="25%"></span>
-                </div>
-
-            </div>
-
-
-            <div class="skill-progress">
-
-                <div class="skill-info">
-                    <span>Surveying</span>
-                    <span class="percentage">0%</span>
-                </div>
-
-                <div class="progress-bar">
-                    <span class="progress" data-width="0%"></span>
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- SKILLS CARDS -->
-
-        <div class="skills-grid">
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    🌊
-                </div>
-
-                <h3>
-                    Marine Surveying
-                </h3>
-
-                <p>
-                    المساحة البحرية وطرق جمع البيانات
-                    والمسح تحت سطح الماء.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    🗺️
-                </div>
-
-                <h3>
-                    Geomatics
-                </h3>
-
-                <p>
-                    الجيوماتكس والخرائط والبيانات
-                    والمعلومات المكانية.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    📍
-                </div>
-
-                <h3>
-                    Surveying
-                </h3>
-
-                <p>
-                    أعمال الرفع المساحي والإحداثيات
-                    وقياس المواقع.
-                </p>
-
-            </div>
-
-
-            <div class="skill-card">
-
-                <div class="skill-icon">
-                    💻
-                </div>
-
-                <h3>
-                    GIS
-                </h3>
-
-                <p>
-                    نظم المعلومات الجغرافية وتحليل
-                    وعرض البيانات المكانية.
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-        <!-- ================= CONTACT ================= -->
-
-        <section class="contact section" id="contact">
-
-            <div class="container">
-
-                <div class="section-title">
-
-                    <span>CONTACT</span>
-
-                    <h2>
-                        تواصل معي
-                    </h2>
-
-                </div>
-
-                <div class="contact-content">
-
-                    <p>
-                        يمكنك التواصل معي من خلال حساباتي:
-                    </p>
-                    <!-- Social Links -->
-
-<div class="hero-social">
-
-    <a href="https://www.facebook.com/bdallhahmdalsyd.816883" target="_blank" aria-label="Facebook">
-        <i class="fa-brands fa-facebook-f"></i>
-    </a>
-
-    <a href="https://www.tiktok.com/@user2091318618071" target="_blank" aria-label="TikTok">
-        <i class="fa-brands fa-tiktok"></i>
-    </a>
-
-    <a href="https://wa.me/201122827623" target="_blank" aria-label="WhatsApp">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
-
-</div>
-                   
-
-                </div>
-
-            </div>
-
-        </section>
-
-    </main>
-
-
-    <!-- ================= FOOTER ================= -->
-
-    <footer class="footer">
-
-        <p>
-            © 2026 Abdullah Ahmed
-        </p>
-
-        <p>
-            Geomatics & Marine Surveying
-        </p>
-
-    </footer>
-
-
-    <!-- JavaScript -->
-
-    <script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
-
 </html>
