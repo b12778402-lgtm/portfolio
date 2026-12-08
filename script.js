@@ -1,124 +1,97 @@
-// ===============================
-// Mobile Menu
-// ===============================
-
+// Mobile navigation
 const menuBtn = document.getElementById("menuBtn");
-const navbar = document.querySelector(".navbar");
-
-menuBtn.addEventListener("click", () => {
-    navbar.classList.toggle("active");
-});
-
-
-// ===============================
-// Close Menu After Clicking Link
-// ===============================
-
+const navbar = document.getElementById("navbar");
 const navLinks = document.querySelectorAll(".navbar a");
 
-navLinks.forEach(link => {
+if (menuBtn && navbar) {
+  menuBtn.addEventListener("click", () => {
+    const isOpen = navbar.classList.toggle("active");
+    menuBtn.setAttribute("aria-expanded", String(isOpen));
+    menuBtn.innerHTML = isOpen
+      ? '<i class="fa-solid fa-xmark"></i>'
+      : '<i class="fa-solid fa-bars"></i>';
+  });
+
+  navLinks.forEach((link) => {
     link.addEventListener("click", () => {
-        navbar.classList.remove("active");
+      navbar.classList.remove("active");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
     });
-});
+  });
 
+  document.addEventListener("click", (event) => {
+    if (!navbar.contains(event.target) && !menuBtn.contains(event.target)) {
+      navbar.classList.remove("active");
+      menuBtn.setAttribute("aria-expanded", "false");
+      menuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+    }
+  });
+}
 
-// ===============================
-// Section Reveal Animation
-// ===============================
-
-const sections = document.querySelectorAll(".section");
-
-const revealSections = () => {
-
-    sections.forEach(section => {
-
-        const sectionTop = section.getBoundingClientRect().top;
-        const windowHeight = window.innerHeight;
-
-        if (sectionTop < windowHeight - 100) {
-            section.classList.add("show");
-        }
-
-    });
-
+// Header appearance on scroll
+const header = document.querySelector(".header");
+const updateHeader = () => {
+  if (header) header.classList.toggle("scrolled", window.scrollY > 20);
 };
+window.addEventListener("scroll", updateHeader, { passive: true });
+updateHeader();
 
-window.addEventListener("scroll", revealSections);
+// Reveal sections when they enter the viewport
+const revealElements = document.querySelectorAll(".reveal");
+if ("IntersectionObserver" in window) {
+  const revealObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("show");
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12 });
 
-revealSections();
+  revealElements.forEach((element) => revealObserver.observe(element));
+} else {
+  revealElements.forEach((element) => element.classList.add("show"));
+}
 
-
-// ===============================
-// Skills Animation
-// ===============================
-
+// Animate skill bars once
 const skillsSection = document.querySelector(".skills");
 const progressBars = document.querySelectorAll(".progress");
-const percentages = document.querySelectorAll(".percentage");
 
+const animateSkills = () => {
+  progressBars.forEach((bar) => {
+    const rawWidth = Number.parseFloat(bar.dataset.width || "0");
+    const width = Math.max(0, Math.min(100, Number.isFinite(rawWidth) ? rawWidth : 0));
+    bar.style.width = `${width}%`;
+  });
+};
 
-// التأكد أن قسم المهارات موجود
-if (skillsSection) {
+if (skillsSection && "IntersectionObserver" in window) {
+  const skillsObserver = new IntersectionObserver((entries, observer) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        animateSkills();
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.25 });
+  skillsObserver.observe(skillsSection);
+} else {
+  animateSkills();
+}
 
-    const skillsObserver = new IntersectionObserver(
-        (entries) => {
+// Highlight the navigation link for the current section
+const sections = document.querySelectorAll("main section[id]");
+if ("IntersectionObserver" in window) {
+  const sectionObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if (entry.isIntersecting) {
+        navLinks.forEach((link) => {
+          link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
+        });
+      }
+    });
+  }, { rootMargin: "-35% 0px -55% 0px" });
 
-            entries.forEach(entry => {
-
-                if (entry.isIntersecting) {
-
-                    progressBars.forEach((bar, index) => {
-
-                        // الحصول على النسبة من HTML
-                        const target = parseInt(bar.dataset.width);
-
-                        // تحريك شريط المهارة
-                        bar.style.width = target + "%";
-
-
-                        // تحريك الرقم
-                        const percentage = percentages[index];
-
-                        if (percentage) {
-
-                            let current = 0;
-
-                            const counter = setInterval(() => {
-
-                                current++;
-
-                                percentage.textContent = current + "%";
-
-
-                                // إيقاف العداد عند الوصول للنسبة النهائية
-                                if (current >= target) {
-
-                                    clearInterval(counter);
-
-                                }
-
-                            }, 20);
-
-                        }
-
-                    });
-
-
-                    // تشغيل الأنيميشن مرة واحدة فقط
-                    skillsObserver.unobserve(entry.target);
-
-                }
-
-            });
-
-        },
-        {
-            threshold: 0.3
-        }
-    );
-
-
-    skillsObserver.observe(skillsSection);
-
+  sections.forEach((section) => sectionObserver.observe(section));
 }
